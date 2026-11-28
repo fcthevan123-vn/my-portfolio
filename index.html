@@ -1,382 +1,646 @@
 <!doctype html>
-<html lang="en" class="scroll-smooth">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>The Van - Developer</title>
-    <link rel="icon" href="./favicon.svg" type="image/svg+xml" sizes="any" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
-      rel="stylesheet"
-    />
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-      tailwind.config = {
-        theme: {
-          extend: {
-            fontFamily: {
-              sans: ['"Inter"', "sans-serif"],
-              mono: ['"JetBrains Mono"', "monospace"],
-            },
-          },
-        },
-      };
-    </script>
-  </head>
-  <body
-    class="bg-[#ffffff] text-zinc-900 font-sans antialiased selection:bg-zinc-200 selection:text-black"
-  >
-    <main
-      class="max-w-2xl mx-auto px-5 py-10 space-y-10 sm:px-6 sm:py-20 sm:space-y-16"
-    >
-      <!-- Header Block -->
-      <header class="space-y-4">
-        <div>
-          <h1 class="text-2xl font-bold tracking-tight text-zinc-950">
-            Lai The Van
-          </h1>
-          <p class="text-sm text-zinc-500 mt-0.5">
-            Frontend Developer &bull; Can Tho, Vietnam
-          </p>
-        </div>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Lai The Van, frontend developer in Can Tho. Selected work on the OZ99 racing voting system and the TSTS migration from COBOL to React.">
+  <meta name="theme-color" content="#FAF9F6">
+  <meta property="og:title" content="Lai The Van — Frontend Developer">
+  <meta property="og:description" content="Frontend work on OZ99 and TSTS, from screen specifications to tested React interfaces.">
+  <title>Lai The Van — Frontend Developer</title>
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml" sizes="any">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --paper: #FAF9F6;
+      --paper-alt: #F3F1EC;
+      --ink: #111111;
+      --graphite: #4A4A46;
+      --muted: #73716A;
+      --hairline: #E2DFD7;
+      --cobalt: #1D4ED8;
+      --cobalt-dark: #1E40AF;
+      --display: "Plus Jakarta Sans", "Inter", system-ui, sans-serif;
+      --text: "Inter", system-ui, sans-serif;
+      --mono: "JetBrains Mono", ui-monospace, monospace;
+      --edge: clamp(20px, 5vw, 64px);
+      --wrap: 1200px;
+    }
 
-        <p class="text-sm text-zinc-700 leading-relaxed">
-          Frontend Developer with over 2 years of experience building web
-          applications using
-          <strong>ReactJS, Next.js, JavaScript, and TypeScript</strong>.
-          Experienced in developing production user interfaces, integrating
-          back-end APIs, writing unit tests, reviewing code, and working in
-          large-scale development teams. Also have hands-on experience with Java
-          Spring Boot, Python, C, and legacy system migration.
-        </p>
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font: 1rem/1.65 var(--text); }
+    ::selection { color: var(--paper); background: var(--cobalt); }
+    :focus-visible { outline: 2px solid var(--cobalt); outline-offset: 4px; }
+    h1, h2, h3, p { margin: 0; }
+    h1, h2, h3 { font-family: var(--display); line-height: 1.08; }
+    h2 { font-size: clamp(2rem, 4vw, 3.25rem); letter-spacing: -.04em; }
+    h3 { font-size: clamp(1.55rem, 2.6vw, 2.5rem); letter-spacing: -.035em; }
+    a { color: inherit; text-underline-offset: 4px; }
+    button, input, textarea, select { font: inherit; }
+    button { color: inherit; }
+    [hidden] { display: none !important; }
+    main, section, article[id] { scroll-margin-top: 84px; }
+    .wrap { width: min(var(--wrap), 100% - var(--edge) * 2); margin-inline: auto; }
+    .meta { color: var(--muted); font: 400 .75rem/1.55 var(--mono); }
+    .text-link { text-decoration-thickness: 1px; }
+    .text-link:hover, summary:hover { color: var(--cobalt); }
+    .skip-link { position: fixed; z-index: 10; top: 8px; left: var(--edge); transform: translateY(-160%); }
+    .skip-link:focus { transform: translateY(0); }
 
-        <nav aria-label="Profile links" class="flex flex-wrap gap-2 pt-1">
-          <a
-            href="mailto:fcthevan123@gmail.com"
-            aria-label="Email"
-            title="Email"
-            class="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-zinc-100 text-zinc-800 transition-colors hover:bg-zinc-200 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-zinc-800"
-          >
-            <svg
-              aria-hidden="true"
-              focusable="false"
-              class="h-5 w-5"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="1.75"
-              stroke-linecap="round"
-              stroke-linejoin="round"
-            >
-              <rect x="3" y="5" width="18" height="14" rx="2" />
-              <path d="m3 7 9 6 9-6" />
-            </svg>
-          </a>
-          <a
-            href="https://github.com/fcthevan123-vn/"
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="GitHub"
-            title="GitHub"
-            class="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-zinc-100 text-zinc-800 transition-colors hover:bg-zinc-200 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-zinc-800"
-          >
-            <svg
-              aria-hidden="true"
-              focusable="false"
-              class="h-5 w-5"
-              viewBox="0 0 24 24"
-              fill="currentColor"
-            >
-              <path
-                d="M12 .75a11.25 11.25 0 0 0-3.56 21.92c.56.1.77-.24.77-.54v-2.1c-3.13.68-3.79-1.33-3.79-1.33-.51-1.3-1.25-1.65-1.25-1.65-1.02-.7.08-.69.08-.69 1.13.08 1.72 1.16 1.72 1.16 1 1.72 2.63 1.22 3.27.94.1-.73.39-1.22.71-1.5-2.5-.29-5.13-1.25-5.13-5.56 0-1.23.44-2.23 1.16-3.02-.12-.28-.5-1.43.11-2.98 0 0 .95-.3 3.1 1.15A10.8 10.8 0 0 1 12 6.17c.96 0 1.92.13 2.82.38 2.15-1.46 3.1-1.15 3.1-1.15.61 1.55.23 2.7.11 2.98.72.79 1.15 1.79 1.15 3.02 0 4.32-2.63 5.27-5.14 5.55.4.35.76 1.03.76 2.08v3.1c0 .3.2.65.78.54A11.25 11.25 0 0 0 12 .75Z"
-              />
-            </svg>
-          </a>
-          <a
-            href="https://www.linkedin.com/in/lai-the-van"
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="LinkedIn"
-            title="LinkedIn"
-            class="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-zinc-100 text-zinc-800 transition-colors hover:bg-zinc-200 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-zinc-800"
-          >
-            <svg
-              aria-hidden="true"
-              focusable="false"
-              class="h-5 w-5"
-              viewBox="0 0 24 24"
-              fill="currentColor"
-            >
-              <path
-                d="M20.45 2H3.55C2.69 2 2 2.68 2 3.52v16.96c0 .84.69 1.52 1.55 1.52h16.9c.86 0 1.55-.68 1.55-1.52V3.52c0-.84-.69-1.52-1.55-1.52ZM7.93 18.75H4.98V9.2h2.95v9.55ZM6.45 7.9a1.71 1.71 0 1 1 0-3.42 1.71 1.71 0 0 1 0 3.42Zm12.3 10.85H15.8v-4.64c0-1.1-.02-2.53-1.54-2.53-1.54 0-1.78 1.21-1.78 2.45v4.72H9.53V9.2h2.83v1.3h.04c.4-.75 1.36-1.54 2.79-1.54 2.98 0 3.56 1.96 3.56 4.5v5.29Z"
-              />
-            </svg>
-          </a>
-          <a
-            href="https://www.reddit.com/user/Rashford058/"
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="Reddit"
-            title="Reddit"
-            class="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-zinc-100 text-zinc-800 transition-colors hover:bg-zinc-200 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-zinc-800"
-          >
-            <svg
-              aria-hidden="true"
-              focusable="false"
-              class="h-5 w-5"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="1.75"
-              stroke-linecap="round"
-              stroke-linejoin="round"
-            >
-              <path
-                d="m12 9 1.5-6 4.5 1M4 11a2 2 0 1 0-1 4m17-4a2 2 0 1 1 1 4"
-              />
-              <circle cx="20" cy="4" r="2" />
-              <ellipse cx="12" cy="15" rx="9" ry="6" />
-              <circle
-                cx="8.5"
-                cy="14"
-                r="1.25"
-                fill="currentColor"
-                stroke="none"
-              />
-              <circle
-                cx="15.5"
-                cy="14"
-                r="1.25"
-                fill="currentColor"
-                stroke="none"
-              />
-              <path d="M8.5 17.5c1.5 1.5 5.5 1.5 7 0" />
-            </svg>
-          </a>
+    .site-header { position: sticky; top: 0; z-index: 5; background: var(--paper); border-bottom: 1px solid var(--hairline); }
+    .header-inner, .footer-inner { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+    .header-inner { min-height: 64px; }
+    .wordmark { display: inline-flex; min-height: 44px; align-items: center; font: 800 1.05rem/1 var(--display); letter-spacing: -.015em; text-decoration: none; white-space: nowrap; }
+    .desktop-nav { display: flex; gap: clamp(18px, 3vw, 40px); }
+    .desktop-nav a, .mobile-nav a { display: inline-flex; align-items: center; min-height: 44px; font-size: .9rem; font-weight: 600; text-decoration: none; }
+    .desktop-nav a:hover, .mobile-nav a:hover { color: var(--cobalt); text-decoration: underline; }
+    .desktop-nav a[aria-current], .mobile-nav a[aria-current] {
+      color: var(--cobalt-dark);
+      text-decoration: underline;
+      text-decoration-thickness: 2px;
+      text-underline-offset: 5px;
+    }
+    .mobile-menu { display: none; }
+
+    .hero { padding-block: clamp(64px, 8.2vw, 112px) 58px; }
+    .hero h1 { font-size: clamp(3.25rem, 7vw, 6.35rem); line-height: 1.02; font-weight: 800; letter-spacing: -.052em; word-spacing: .025em; }
+    .hero h1 span { display: block; color: var(--cobalt); }
+    .hero .meta { margin-bottom: 17px; color: var(--graphite); }
+    .hero-intro { max-width: 72ch; margin-top: 24px; color: var(--graphite); font-size: clamp(1rem, 1.65vw, 1.2rem); }
+    .actions { display: flex; align-items: center; flex-wrap: wrap; gap: 12px 20px; margin-top: 24px; }
+    .button {
+      display: inline-flex;
+      min-height: 46px;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 8px 16px;
+      border: 1px solid var(--ink);
+      background: var(--ink);
+      color: var(--paper);
+      font-size: .9rem;
+      font-weight: 600;
+      cursor: pointer;
+      text-decoration: none;
+      transition: background .15s ease, border-color .15s ease, transform .15s ease;
+    }
+    .button:hover { background: var(--cobalt); border-color: var(--cobalt); transform: translateY(-1px); }
+    .button:active { transform: translateY(1px); }
+    .button.secondary { background: transparent; color: var(--ink); border-color: var(--hairline); }
+    .button.secondary:hover { color: var(--cobalt); border-color: var(--cobalt); }
+    .hero .text-link { display: inline-flex; min-height: 44px; align-items: center; font-size: .9rem; font-weight: 600; }
+    [data-enter] { animation: enter .38s ease-out both; }
+    @keyframes enter { from { opacity: 0; transform: translateY(5px); } to { opacity: 1; transform: none; } }
+
+    .section-title { margin-bottom: clamp(22px, 3vw, 42px); }
+    .work, .skills, .background, .contact { border-top: 1px solid var(--hairline); padding-block: clamp(39px, 6vw, 82px); }
+    .work { padding-top: clamp(39px, 5vw, 55px); }
+    .project { border-top: 1px solid var(--hairline); padding-block: clamp(25px, 4.4vw, 60px); }
+    .project:first-of-type { padding-top: clamp(24px, 3vw, 32px); }
+    .project:last-child { padding-bottom: 0; }
+    .project-grid, .skills-layout, .background-layout, .contact-layout {
+      display: grid;
+      grid-template-columns: repeat(12, minmax(0, 1fr));
+      gap: 24px;
+      align-items: start;
+    }
+    :is(.project-grid, .skills-layout, .background-layout, .contact-layout) > :first-child { grid-column: span 7; }
+    :is(.project-grid, .skills-layout, .background-layout, .contact-layout) > :last-child { grid-column: span 5; }
+    .project .project-id { margin-bottom: 11px; color: var(--cobalt-dark); }
+    .project h3 { max-width: 20ch; }
+    .project-copy { max-width: 56ch; margin-top: 16px; color: var(--graphite); }
+    .project-context { margin-top: 15px; }
+    .feature {
+      display: flex;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 2px 13px;
+      margin-top: 17px;
+      font-size: .875rem;
+      line-height: 1.5;
+      color: var(--graphite);
+    }
+    .feature strong { color: var(--cobalt-dark); font: 700 1.5rem/1.2 var(--display); }
+    .flow { margin: 0; padding: clamp(18px, 2.8vw, 36px); border: 1px solid var(--hairline); background: var(--paper-alt); }
+    .flow-title { color: var(--graphite); }
+    .flow ol { list-style: none; margin: 17px 0 0; padding: 0; }
+    .flow li { position: relative; display: flex; align-items: center; gap: 10px; min-height: 38px; margin-left: 5px; padding: 4px 0 4px 21px; font-size: .9rem; font-weight: 600; line-height: 1.35; }
+    .flow li::before { position: absolute; left: -3px; width: 7px; height: 7px; background: var(--cobalt); content: ""; }
+    .flow li:not(:last-child)::after { position: absolute; left: 0; top: calc(50% + 4px); bottom: calc(-50% + 4px); border-left: 1px solid var(--cobalt); content: ""; }
+    .flow li:last-child { color: var(--cobalt-dark); }
+    .case-details { margin-top: 13px; }
+    summary { cursor: pointer; font-size: .9rem; font-weight: 600; }
+    .disclosure > summary { display: flex; align-items: center; gap: 10px; min-height: 44px; width: fit-content; list-style: none; }
+    .disclosure > summary::-webkit-details-marker { display: none; }
+    .disclosure > summary::before { display: inline-grid; width: 20px; height: 20px; place-items: center; flex: none; color: var(--cobalt-dark); font: 500 1rem/1 var(--mono); content: "+"; }
+    .disclosure[open] > summary::before { content: "−"; }
+    .case-details ul { max-width: 64ch; padding-left: 2rem; margin: 3px 0 0; color: var(--graphite); font-size: .9375rem; }
+    .case-details li + li { margin-top: 8px; }
+    .case-details li::marker { color: var(--cobalt); }
+    .project-filter { display: flex; justify-content: space-between; gap: 8px 18px; flex-wrap: wrap; align-items: center; margin: -8px 0 16px; font-size: .9rem; color: var(--graphite); }
+
+    .skills-layout h3, .background-layout h3, .contact-layout h3 { font-size: clamp(1.25rem, 2vw, 1.65rem); letter-spacing: -.025em; }
+    .skills-layout p:not(.meta), .background-layout p:not(.meta), .contact-layout p:not(.meta) { margin-top: 9px; color: var(--graphite); }
+    .tools { margin-top: 22px; }
+    .tool-controls { display: grid; gap: 15px; margin-top: 8px; }
+    .tool-category { max-width: 300px; }
+    .tool-group { border-bottom: 1px solid var(--hairline); padding-block: 0 14px; }
+    .tool-group h3 { margin-bottom: 9px; font: 500 .75rem/1.5 var(--mono); color: var(--muted); }
+    .tool-list { display: flex; flex-wrap: wrap; gap: 7px; }
+    .tool-list button { min-height: 44px; border: 1px solid var(--hairline); background: transparent; padding: 5px 10px; font-size: .875rem; cursor: pointer; }
+    .tool-list button:hover { border-color: var(--cobalt); color: var(--cobalt-dark); }
+    .tool-list button[aria-pressed="true"] { background: var(--cobalt); border-color: var(--cobalt); color: var(--paper); }
+    .tool-evidence { display: flex; gap: 6px 16px; align-items: center; flex-wrap: wrap; font-size: .9rem; color: var(--graphite); }
+    .tool-evidence a, .project-filter button { display: inline-flex; align-items: center; min-height: 44px; }
+    .project-filter button { border: 0; padding: 0 6px; background: transparent; color: var(--cobalt-dark); cursor: pointer; }
+    .background-layout .meta { margin-bottom: 8px; }
+    .contact-layout p.contact-intro { max-width: 44ch; margin-top: 0; }
+    .contact-list { max-width: 20rem; margin: 16px 0 0; }
+    .contact-row { display: grid; grid-template-columns: minmax(0, 1fr) 6rem; align-items: center; gap: 8px; }
+    .contact-row a, .copy-button, .footer-inner a { display: inline-flex; min-height: 44px; align-items: center; }
+    .contact-row a { display: block; width: fit-content; align-content: center; overflow-wrap: anywhere; }
+    .contact-email { color: var(--cobalt-dark); font-size: .9rem; font-weight: 600; }
+    .copy-button { border: 0; background: transparent; padding-inline: 8px; color: var(--cobalt-dark); font-size: .82rem; font-weight: 600; cursor: pointer; white-space: nowrap; }
+    .copy-button:hover { text-decoration: underline; }
+    .composer { align-self: start; border-top: 1px solid var(--hairline); border-bottom: 1px solid var(--hairline); }
+    .composer form { display: grid; gap: 13px; margin: 12px 0 17px; }
+    label { display: grid; gap: 4px; font-size: .875rem; font-weight: 600; }
+    input, textarea, select { min-height: 44px; width: 100%; border: 1px solid var(--muted); border-radius: 0; background: var(--paper); padding: 8px 10px; color: var(--ink); font-size: 1rem; font-weight: 400; }
+    textarea { resize: vertical; }
+    .composer .actions { margin-top: 2px; }
+    .draft-status { color: var(--graphite); font-size: .875rem; }
+    .contact-layout .draft-status:empty { margin: 0; }
+    .site-footer { border-top: 1px solid var(--hairline); padding-block: 10px; }
+    .footer-inner { font-size: .875rem; }
+
+    #status { position: fixed; bottom: 12px; right: 12px; z-index: 6; max-width: calc(100% - 24px); margin: 0; background: var(--ink); color: var(--paper); padding: 8px 12px; font-size: .875rem; }
+    #status:empty { clip-path: inset(50%); }
+
+    @media (max-width: 720px) {
+      .header-inner { min-height: 58px; }
+      .desktop-nav { display: none; }
+      .mobile-menu { display: block; }
+      .mobile-menu > summary { min-height: 44px; min-width: 44px; justify-content: end; }
+      .mobile-menu > summary::before { width: 12px; }
+      .mobile-nav { position: absolute; inset: 100% 0 auto; display: grid; max-height: calc(100dvh - 59px); overflow-y: auto; padding: 7px var(--edge); border-block: 1px solid var(--hairline); background: var(--paper); }
+      .mobile-nav a { border-bottom: 1px solid var(--hairline); }
+      .mobile-nav a:last-child { border-bottom: 0; }
+      .hero { padding-block: 42px 36px; }
+      .hero h1 { font-size: clamp(1.95rem, 8.9vw, 4.35rem); }
+      .hero .meta { margin-bottom: 12px; }
+      .hero-intro { margin-top: 17px; }
+      .hero .actions { margin-top: 18px; gap: 5px 14px; }
+      .project-grid, .skills-layout, .background-layout, .contact-layout { grid-template-columns: minmax(0, 1fr); }
+      :is(.project-grid, .skills-layout, .background-layout, .contact-layout) > :is(:first-child, :last-child) { grid-column: 1; }
+      .project-grid { gap: 18px; }
+      .project-copy { margin-top: 12px; }
+      .flow { padding-block: 15px; }
+      .flow ol { margin-top: 8px; }
+      .flow li { min-height: 34px; }
+      main, section, article[id] { scroll-margin-top: 73px; }
+    }
+
+    @media (max-width: 360px) {
+      .hero { padding-block: 26px 22px; }
+      .hero-intro { margin-top: 14px; line-height: 1.55; }
+      .hero .actions { margin-top: 14px; }
+      .work { padding-top: 30px; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      [data-enter] { animation: none; }
+      .button { transition: none; }
+      .button:hover, .button:active { transform: none; }
+    }
+
+    @media print {
+      body { background: white; }
+      .site-header, .site-footer, .skip-link, #status { display: none !important; }
+    }
+  </style>
+</head>
+<body>
+  <div id="page">
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a href="#main" class="skip-link button">Skip to content</a>
+        <a class="wordmark" href="#top">Lai The Van</a>
+        <nav class="desktop-nav" aria-label="Main navigation">
+          <a href="#work">Work</a>
+          <a href="#skills">Skills</a>
+          <a href="#background">Background</a>
+          <a href="#contact">Contact</a>
         </nav>
+        <details class="mobile-menu disclosure" id="mobile-menu">
+          <summary>Menu</summary>
+          <nav class="mobile-nav" aria-label="Mobile navigation">
+            <a href="#work">Work</a>
+            <a href="#skills">Skills</a>
+            <a href="#background">Background</a>
+            <a href="#contact">Contact</a>
+          </nav>
+        </details>
+      </div>
+    </header>
 
-        <!-- <div
-          class="flex flex-col gap-y-1 text-xs text-zinc-500 font-mono pt-1 break-words sm:flex-row sm:flex-wrap sm:gap-x-4"
-        >
-          <span>Email: laithevan.work@gmail.com</span>
-          <span class="hidden sm:inline" aria-hidden="true">&bull;</span>
-          <span>Education: Can Tho University (GPA 3.50/4.00)</span>
-        </div> -->
-      </header>
+    <main id="main" tabindex="-1">
+      <section id="top" class="hero wrap" aria-labelledby="hero-title" data-enter>
+        <div>
+          <p class="meta">Based in Can Tho, Vietnam</p>
+          <h1 id="hero-title">From business rules <span>to working interfaces.</span></h1>
+          <p class="hero-intro">I build Next.js screens for a racing voting system. I’ve also helped move legacy COBOL workflows to React and TypeScript. I write screen specs and test components.</p>
+          <div class="actions">
+            <a class="button" href="#work">View projects <span aria-hidden="true">↓</span></a>
+            <a class="text-link" href="./The_Van_CV.pdf" type="application/pdf" target="_blank" rel="noopener">View résumé</a>
+          </div>
+        </div>
+      </section>
 
-      <!-- Education -->
-      <section class="space-y-4">
-        <h2
-          class="text-xs font-mono font-bold uppercase tracking-wider text-zinc-400"
-        >
-          Education
-        </h2>
-        <div
-          class="flex flex-col gap-3 text-sm sm:flex-row sm:items-baseline sm:justify-between sm:text-xs"
-        >
+      <section id="work" class="work wrap" aria-labelledby="work-title">
+        <h2 id="work-title" class="section-title" tabindex="-1">Selected work</h2>
+        <div class="project-filter" id="project-filter" hidden>
+          <span id="project-filter-label" role="status"></span>
+          <button class="text-link" type="button" id="clear-project-filter">Show all projects</button>
+        </div>
+
+        <article id="oz99" class="project" aria-labelledby="oz99-title">
+          <div class="project-grid">
+            <div>
+              <p class="meta project-id">OZ99 · Feb 2026–Present</p>
+              <h3 id="oz99-title">Racing voting screens</h3>
+              <p class="project-copy">I used the initial designs to write screen specs, then built the screens in Next.js and TypeScript. OZ99 handles voting for horse, bicycle, and auto racing.</p>
+              <p class="meta project-context">172-person project team</p>
+              <details class="case-details disclosure">
+                <summary>How I built the OZ99 screens</summary>
+                <ul>
+                  <li>The specs spelled out edge cases and what the browser needed to check before accepting input.</li>
+                  <li>I used AI to help draft the specs and set up reusable agents and skills for unit tests and bug fixes.</li>
+                  <li>I reviewed teammates’ changes in GitLab against our coding standards.</li>
+                </ul>
+              </details>
+            </div>
+            <div class="flow" data-visual aria-labelledby="oz99-flow-title">
+              <p class="meta flow-title" id="oz99-flow-title">From design to code on OZ99</p>
+              <ol>
+                <li>Read the design notes</li>
+                <li>Write the screen spec</li>
+                <li>Build the screen in Next.js</li>
+                <li>Write unit tests</li>
+              </ol>
+            </div>
+          </div>
+        </article>
+
+        <article id="tsts" class="project" aria-labelledby="tsts-title">
+          <div class="project-grid">
+            <div>
+              <p class="meta project-id">TSTS · Nov 2024–Oct 2025</p>
+              <h3 id="tsts-title">React screens for COBOL workflows</h3>
+              <p class="project-copy">I rebuilt screens in React and TypeScript for workflows that had run in COBOL. I added input checks in the browser and connected the screens to REST APIs.</p>
+              <p class="feature"><strong>&gt;70%</strong> unit test coverage for TSTS frontend components</p>
+              <p class="meta project-context">144-person migration team</p>
+              <details class="case-details disclosure">
+                <summary>How I built the TSTS screens</summary>
+                <ul>
+                  <li>I used AI to help read the COBOL code and identify the rules the new screens had to follow.</li>
+                  <li>I tested the input checks and API integration and wrote unit tests for the React components.</li>
+                </ul>
+              </details>
+            </div>
+            <div class="flow" data-visual aria-labelledby="tsts-flow-title">
+              <p class="meta flow-title" id="tsts-flow-title">From COBOL rules to React on TSTS</p>
+              <ol>
+                <li>Find the rule in COBOL</li>
+                <li>Check user input in React</li>
+                <li>Connect the screen to the REST API</li>
+                <li>Test the React components</li>
+              </ol>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <section id="skills" class="skills wrap" aria-labelledby="skills-title">
+        <h2 id="skills-title" class="section-title" tabindex="-1">Frontend skills</h2>
+        <div class="skills-layout">
           <div>
-            <span class="font-semibold text-zinc-950 text-sm block"
-              >Can Tho University</span
-            >
-            <span class="text-zinc-600"
-              >Bachelor's Degree in Information Technology</span
-            >
+            <h3>React, Next.js, and TypeScript</h3>
+            <p>I build screens in Next.js and React with TypeScript. I also work with Vue, JavaScript, HTML, and CSS.</p>
           </div>
-          <div class="shrink-0 sm:text-right">
-            <span class="font-mono font-semibold text-zinc-900 block"
-              >GPA: 3.50 / 4.00</span
-            >
-            <span class="text-zinc-400">2020 &ndash; 2024</span>
+          <div>
+            <h3>Input checks, APIs, and tests</h3>
+            <p>I write browser-side input checks, connect screens to REST APIs, and test React components. I also review changes in GitLab.</p>
+          </div>
+        </div>
+        <details class="tools disclosure" id="tools" hidden>
+          <summary>Explore tools and technologies</summary>
+          <div class="tool-controls">
+            <label class="tool-category" for="tool-category">Filter tools by category
+              <select id="tool-category"><option value="">All categories</option></select>
+            </label>
+            <div id="tool-groups"></div>
+            <div class="tool-evidence">
+              <span id="tool-note" role="status">Select a tool to see where I’ve used it.</span>
+              <a id="tool-work" class="text-link" href="#work" hidden>View matching projects</a>
+            </div>
+          </div>
+        </details>
+      </section>
+
+      <section id="background" class="background wrap" aria-labelledby="background-title">
+        <h2 id="background-title" class="section-title" tabindex="-1">Experience and education</h2>
+        <div class="background-layout">
+          <div>
+            <p class="meta">Nov 2024–Present</p>
+            <h3>Frontend / Software Developer</h3>
+            <p>I started on TSTS, rebuilding screens for workflows that ran in COBOL. On OZ99, I write screen specs and build voting screens in Next.js.</p>
+          </div>
+          <div>
+            <p class="meta">2020–2024</p>
+            <h3>Bachelor’s in Information Technology</h3>
+            <p>Can Tho University · GPA 3.50 / 4.00</p>
           </div>
         </div>
       </section>
 
-      <!-- Skills -->
-      <section class="space-y-4">
-        <h2
-          class="text-xs font-mono font-bold uppercase tracking-wider text-zinc-400"
-        >
-          Skills
-        </h2>
-        <div class="space-y-2 text-sm leading-relaxed sm:text-xs">
-          <p>
-            <strong class="text-zinc-950 font-medium">Frontend:</strong>
-            <span class="text-zinc-600"
-              >ReactJS, NextJS, VueJS, TypeScript, JavaScript, TailwindCSS,
-              Bootstrap</span
-            >
-          </p>
-          <p>
-            <strong class="text-zinc-950 font-medium">Backend:</strong>
-            <span class="text-zinc-600"
-              >NodeJS, ExpressJS, Java Spring Boot (Basic)</span
-            >
-          </p>
-          <p>
-            <strong class="text-zinc-950 font-medium">Databases:</strong>
-            <span class="text-zinc-600">PostgreSQL, MongoDB</span>
-          </p>
-          <p>
-            <strong class="text-zinc-950 font-medium"
-              >Systems &amp; DevOps:</strong
-            >
-            <span class="text-zinc-600"
-              >C, Pro*C, Python, Linux (RHEL 8.10, AIX 7.2), Git, GitLab,
-              GitHub, Jira, Postman</span
-            >
-          </p>
-          <p>
-            <strong class="text-zinc-950 font-medium">AI Tools:</strong>
-            <span class="text-zinc-600"
-              >GitHub Copilot, Codex, Cursor, Claude Code</span
-            >
-          </p>
-        </div>
-      </section>
-
-      <!-- Experience List -->
-      <section class="space-y-8">
-        <h2
-          class="text-xs font-mono font-bold uppercase tracking-wider text-zinc-400"
-        >
-          Experience
-        </h2>
-
-        <div class="space-y-10">
-          <!-- OZ99 -->
-          <div class="space-y-2">
-            <div
-              class="flex flex-col gap-1 sm:flex-row sm:items-baseline sm:justify-between sm:gap-4"
-            >
-              <h3 class="text-sm font-semibold text-zinc-950">
-                Developer &mdash; Project OZ99
-              </h3>
-              <span class="text-xs text-zinc-400 font-mono"
-                >02/2026 &ndash; Present</span
-              >
+      <section id="contact" class="contact wrap" aria-labelledby="contact-title">
+        <h2 id="contact-title" class="section-title" tabindex="-1">Contact</h2>
+        <div class="contact-layout">
+          <div>
+            <p class="contact-intro">Open to frontend roles and remote projects.</p>
+            <div class="contact-list">
+              <div class="contact-row">
+                <a class="text-link contact-email" href="mailto:fcthevan123@gmail.com">fcthevan123@gmail.com</a>
+                <button type="button" class="copy-button" data-copy="fcthevan123@gmail.com" data-label="Email address">Copy email</button>
+              </div>
+              <div class="contact-row">
+                <a class="text-link" href="tel:0399619422">0399619422</a>
+                <button type="button" class="copy-button" data-copy="0399619422" data-label="Phone number">Copy number</button>
+              </div>
+              <div class="contact-row">
+                <a class="text-link" href="https://www.linkedin.com/in/lai-the-van/" target="_blank" rel="noopener noreferrer">LinkedIn profile</a>
+              </div>
             </div>
-            <div
-              class="flex flex-wrap items-center gap-x-2 gap-y-1 text-xs text-zinc-500"
-            >
-              <span>Team Size: 172</span>
-              <span>&bull;</span>
-              <span>Sports Racing Real-Time Voting</span>
-            </div>
-            <ul
-              class="text-sm sm:text-xs text-zinc-600 space-y-1.5 list-disc list-outside ml-4 leading-relaxed pt-1"
-            >
-              <li>
-                Developed production user interfaces using Next.js and
-                TypeScript based on detailed design specifications.
-              </li>
-              <li>
-                Created detailed screen design documents from provided basic
-                design documents to support implementation.
-              </li>
-              <li>
-                Conducted code reviews to maintain code quality, consistency,
-                maintainability, and compliance with project coding standards.
-              </li>
-              <li>
-                Collaborated within a large-scale development team to implement
-                and maintain system features.
-              </li>
-            </ul>
           </div>
-
-          <!-- RTM02 -->
-          <div class="space-y-2">
-            <div
-              class="flex flex-col gap-1 sm:flex-row sm:items-baseline sm:justify-between sm:gap-4"
-            >
-              <h3 class="text-sm font-semibold text-zinc-950">
-                Developer &mdash; Project RTM02
-              </h3>
-              <span class="text-xs text-zinc-400 font-mono"
-                >10/2025 &ndash; 02/2026</span
-              >
-            </div>
-            <div
-              class="flex flex-wrap items-center gap-x-2 gap-y-1 text-xs text-zinc-500"
-            >
-              <span>Team Size: 50</span>
-              <span>&bull;</span>
-              <span>AIX 7.2 to RHEL 8.10 Migration</span>
-            </div>
-            <ul
-              class="text-sm sm:text-xs text-zinc-600 space-y-1.5 list-disc list-outside ml-4 leading-relaxed pt-1"
-            >
-              <li>
-                Migrated Makefiles, Shell Scripts, and Pro*C source code from
-                the AIX 7.2 environment to RHEL 8.10.
-              </li>
-              <li>
-                Converted Pro*C source code to C while maintaining existing
-                system functionality.
-              </li>
-              <li>
-                Developed unit tests for converted C code with a target coverage
-                of 70%.
-              </li>
-              <li>
-                Executed and verified batch jobs to ensure expected system
-                behavior after migration.
-              </li>
-              <li>
-                Built Python utility scripts to automatically collect and
-                process unit test output.
-              </li>
-            </ul>
-          </div>
-
-          <!-- TSTS -->
-          <div class="space-y-2">
-            <div
-              class="flex flex-col gap-1 sm:flex-row sm:items-baseline sm:justify-between sm:gap-4"
-            >
-              <h3 class="text-sm font-semibold text-zinc-950">
-                Developer &mdash; Project TSTS
-              </h3>
-              <span class="text-xs text-zinc-400 font-mono"
-                >11/2024 &ndash; 10/2025</span
-              >
-            </div>
-            <div
-              class="flex flex-wrap items-center gap-x-2 gap-y-1 text-xs text-zinc-500"
-            >
-              <span>Team Size: 144</span>
-              <span>&bull;</span>
-              <span>COBOL Mainframe to ReactJS &amp; Spring Boot</span>
-            </div>
-            <ul
-              class="text-sm sm:text-xs text-zinc-600 space-y-1.5 list-disc list-outside ml-4 leading-relaxed pt-1"
-            >
-              <li>
-                Developed user interfaces using ReactJS and TypeScript based on
-                the client's legacy system and project requirements.
-              </li>
-              <li>
-                Implemented input validation and integrated frontend components
-                with back-end APIs.
-              </li>
-              <li>
-                Analyzed legacy COBOL applications and converted business
-                functionality into Java Spring Boot services.
-              </li>
-              <li>
-                Developed unit tests for UI components and achieved over 70%
-                code coverage.
-              </li>
-              <li>
-                Collaborated with the development team using Jira for project
-                management and GitLab for source control.
-              </li>
-            </ul>
-          </div>
+          <details class="composer disclosure">
+            <summary>Compose an email</summary>
+            <form id="contact-form">
+              <label>Name or company<input name="sender" required autocomplete="name"></label>
+              <label>Subject<input name="subject" required></label>
+              <label>Message<textarea name="message" rows="4" required></textarea></label>
+              <div>
+                <div class="actions">
+                  <button class="button" type="submit">Open email draft</button>
+                  <button class="button secondary" type="button" id="copy-draft">Copy draft</button>
+                </div>
+                <p class="draft-status" id="draft-status" role="status"></p>
+              </div>
+            </form>
+          </details>
         </div>
       </section>
     </main>
-  </body>
+
+    <footer class="site-footer">
+      <div class="wrap footer-inner">
+        <p class="meta">© 2026 Lai The Van</p>
+        <a class="text-link" href="#top">Back to top</a>
+      </div>
+    </footer>
+  </div>
+
+  <p id="status" role="status"></p>
+
+  <script>
+    const mobileMenu = document.getElementById('mobile-menu');
+    const header = document.querySelector('.site-header');
+    const main = document.querySelector('main');
+    const navLinks = Array.from(header.querySelectorAll('nav a'));
+    const navSections = Array.from(main.querySelectorAll('section[id]:not(#top)'));
+    navLinks.forEach(link => {
+      link.addEventListener('click', event => {
+        if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+        mobileMenu.open = false;
+        requestAnimationFrame(() => {
+          document.querySelector(link.hash + ' h2').focus({ preventScroll: true });
+        });
+      });
+    });
+    mobileMenu.addEventListener('keydown', event => {
+      if (event.key === 'Escape' && mobileMenu.open) {
+        mobileMenu.open = false;
+        mobileMenu.querySelector('summary').focus();
+      }
+    });
+
+    let currentSection;
+    let currentSectionFrame;
+    function updateCurrentSection() {
+      const readingLine = header.getBoundingClientRect().bottom + 32;
+      const atEnd = window.scrollY > 0 &&
+        window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 2;
+      const section = atEnd
+        ? navSections.at(-1)
+        : navSections.findLast(item => item.getBoundingClientRect().top <= readingLine);
+      if (section === currentSection) return;
+      currentSection = section;
+      navLinks.forEach(link => {
+        if (section && link.hash === '#' + section.id) link.setAttribute('aria-current', 'location');
+        else link.removeAttribute('aria-current');
+      });
+    }
+
+    function scheduleSectionUpdate() {
+      if (currentSectionFrame !== undefined) return;
+      currentSectionFrame = requestAnimationFrame(() => {
+        currentSectionFrame = undefined;
+        updateCurrentSection();
+      });
+    }
+
+    window.addEventListener('scroll', scheduleSectionUpdate, { passive: true });
+    window.addEventListener('resize', scheduleSectionUpdate);
+    new ResizeObserver(scheduleSectionUpdate).observe(main);
+    scheduleSectionUpdate();
+
+    const status = document.getElementById('status');
+    let statusTimer;
+    function announce(message) {
+      clearTimeout(statusTimer);
+      status.textContent = message;
+      statusTimer = setTimeout(() => { status.textContent = ''; }, 3200);
+    }
+
+    async function copyText(value, label, report = announce) {
+      try {
+        await navigator.clipboard.writeText(value);
+      } catch {
+        const previouslyFocused = document.activeElement;
+        const field = document.createElement('textarea');
+        field.value = value;
+        field.readOnly = true;
+        field.style.position = 'fixed';
+        field.style.opacity = '0';
+        document.body.append(field);
+        field.select();
+        let copied = false;
+        try { copied = document.execCommand('copy'); }
+        catch { /* Both clipboard methods are unavailable. */ }
+        finally {
+          field.remove();
+          previouslyFocused?.focus({ preventScroll: true });
+        }
+        if (!copied) {
+          report('Clipboard unavailable. Select and copy the text directly.');
+          return;
+        }
+      }
+      report(label + ' copied.');
+    }
+
+    document.querySelectorAll('[data-copy]').forEach(button => {
+      button.addEventListener('click', () => copyText(button.dataset.copy, button.dataset.label));
+    });
+
+    const contactForm = document.getElementById('contact-form');
+    const draftStatus = document.getElementById('draft-status');
+    function reportDraft(message) {
+      draftStatus.textContent = message;
+    }
+
+    contactForm.addEventListener('input', event => {
+      event.target.setCustomValidity('');
+      reportDraft('');
+    });
+
+    function emailDraft() {
+      const data = new FormData(contactForm);
+      const sender = data.get('sender').trim();
+      const subject = data.get('subject').trim();
+      const message = data.get('message').trim();
+      return {
+        subject: subject || 'Frontend developer inquiry',
+        body: ['Hi Lai The Van,', message, sender && 'Best regards,\n' + sender].filter(Boolean).join('\n\n'),
+      };
+    }
+
+    contactForm.addEventListener('submit', event => {
+      event.preventDefault();
+      const blankField = Array.from(contactForm.querySelectorAll('[required]')).find(field => !field.value.trim());
+      if (blankField) {
+        blankField.setCustomValidity('Enter text in this field.');
+        blankField.reportValidity();
+        return;
+      }
+      const { subject, body } = emailDraft();
+      reportDraft('Draft ready. Send it from your email app, or use Copy draft.');
+      window.location.href = 'mailto:fcthevan123@gmail.com?subject=' +
+        encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+    });
+    document.getElementById('copy-draft').addEventListener('click', () => {
+      const { subject, body } = emailDraft();
+      copyText('To: fcthevan123@gmail.com\nSubject: ' + subject + '\n\n' + body, 'Email draft', reportDraft);
+    });
+
+    const tools = {
+      'Frontend': [
+        ['React', 'tsts', 'I used React to build screens and test components during the COBOL migration.'],
+        ['Next.js', 'oz99', 'I built the OZ99 production screens in Next.js.'],
+        ['Vue', '', 'I also work with Vue for frontend development.'],
+        ['TypeScript', 'oz99 tsts', 'I wrote the Next.js screens on OZ99 and the React screens on TSTS in TypeScript.'],
+        ['JavaScript', 'oz99 tsts', 'I used JavaScript for UI behavior, validation and testing.'],
+        ['HTML and CSS', 'oz99 tsts', 'I used HTML and CSS to turn screen specs into responsive layouts.'],
+        ['Tailwind CSS', 'oz99', 'I styled Next.js screens with Tailwind CSS on OZ99.'],
+        ['Bootstrap', '', 'I’m familiar with Bootstrap’s responsive grid and components.'],
+      ],
+      'Backend and APIs': [
+        ['REST APIs', 'tsts', 'I connected the TSTS frontend to REST APIs and verified the integration flows.'],
+        ['Node.js', '', 'I’m familiar with Node.js for backend work and frontend tooling.'],
+        ['Express', '', 'I’m familiar with building REST APIs in Express.'],
+        ['Java Spring Boot', 'tsts', 'I know the basics of Spring Boot, which ran on the backend during the TSTS migration.'],
+      ],
+      'Databases': [
+        ['PostgreSQL', '', 'I’ve worked with relational data models and SQL queries.'],
+        ['MongoDB', '', 'I’ve worked with document-oriented data models.'],
+      ],
+      'Development tools': [
+        ['Git', 'oz99 tsts', 'I used Git for version control and team branches.'],
+        ['GitLab', 'oz99 tsts', 'I used GitLab for source control and peer review.'],
+        ['GitHub', '', 'I’ve used GitHub to host repositories and collaborate.'],
+        ['Vercel', '', 'I’m familiar with hosting and preview deployments on Vercel.'],
+        ['Jira', 'oz99 tsts', 'I used Jira to track project work and issues.'],
+        ['Postman', 'tsts', 'I used Postman to check REST API payloads.'],
+      ],
+      'AI tools': [
+        ['Cursor', 'oz99 tsts', 'I used Cursor during implementation and debugging.'],
+        ['Claude Code', 'oz99', 'I used Claude Code for custom agents and drafting screen specifications.'],
+        ['GitHub Copilot', 'oz99 tsts', 'I used GitHub Copilot to assist with implementation and unit tests.'],
+        ['Codex', '', 'I use Codex to draft specs and check code.'],
+        ['Gemini CLI', '', 'I use Gemini CLI for code analysis from the terminal.'],
+      ],
+    };
+
+    const category = document.getElementById('tool-category');
+    const groups = document.getElementById('tool-groups');
+    const note = document.getElementById('tool-note');
+    const toolWork = document.getElementById('tool-work');
+    const filter = document.getElementById('project-filter');
+    const filterLabel = document.getElementById('project-filter-label');
+    const clearFilter = document.getElementById('clear-project-filter');
+    const projects = Array.from(document.querySelectorAll('.project'));
+    let selectedTool = null;
+
+    function setTool(tool) {
+      if (selectedTool) selectedTool.setAttribute('aria-pressed', 'false');
+      selectedTool = tool;
+      if (tool) tool.setAttribute('aria-pressed', 'true');
+
+      const matches = tool?.dataset.projects.split(' ').filter(Boolean) ?? [];
+      projects.forEach(project => { project.hidden = matches.length > 0 && !matches.includes(project.id); });
+      filter.hidden = matches.length === 0;
+      filterLabel.textContent = matches.length === 0 ? '' : 'Projects using ' + tool.textContent;
+      toolWork.hidden = matches.length === 0;
+      note.textContent = tool ? tool.dataset.note : 'Select a tool to see where I’ve used it.';
+    }
+
+    Object.entries(tools).forEach(([name, entries]) => {
+      category.add(new Option(name, name));
+      const group = document.createElement('div');
+      group.className = 'tool-group';
+      group.dataset.category = name;
+
+      const heading = document.createElement('h3');
+      heading.textContent = name;
+      const list = document.createElement('div');
+      list.className = 'tool-list';
+
+      entries.forEach(([label, references, description]) => {
+        const button = document.createElement('button');
+        button.type = 'button';
+        button.textContent = label;
+        button.dataset.projects = references;
+        button.dataset.note = description;
+        button.setAttribute('aria-pressed', 'false');
+        button.addEventListener('click', () => setTool(button === selectedTool ? null : button));
+        list.append(button);
+      });
+      group.append(heading, list);
+      groups.append(group);
+    });
+
+    category.addEventListener('change', () => {
+      Array.from(groups.children).forEach(group => { group.hidden = Boolean(category.value) && group.dataset.category !== category.value; });
+      if (selectedTool?.closest('.tool-group').hidden) setTool(null);
+    });
+    clearFilter.addEventListener('click', () => {
+      setTool(null);
+      document.getElementById('work-title').focus({ preventScroll: true });
+    });
+    document.getElementById('tools').hidden = false;
+  </script>
+</body>
 </html>
